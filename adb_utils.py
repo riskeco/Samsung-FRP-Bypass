@@ -1,3 +1,4 @@
+#upfdate
 import subprocess
 import time
 
